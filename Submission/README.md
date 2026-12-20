@@ -9,6 +9,7 @@
 | 자료 | 파일 |
 | --- | --- |
 | 데모 영상 | [MP4](CRADLE_Demo.mp4) (한국어 자막 포함) · [자막 원고](CRADLE_ko.srt) · [썸네일](CRADLE_Thumbnail.jpg) · [YouTube 업로드 문안](YouTube.txt) |
+| 공포 예고편 | [NIGHT CUT](CRADLE_Night.mp4) · [업로드 문안](YouTube_Night.txt) |
 | 1차 심사 | [5쪽 PDF](CRADLE_Preliminary.pdf) |
 | 결선 발표 | [10쪽 PDF](CRADLE_Final.pdf) · [발표 원고](Presenter_Notes.md) |
 | Unreal 프로젝트 | [CRADLE.uproject](../CRADLE.uproject) |
