@@ -1,8 +1,19 @@
 # CRADLE 계정별 작업 배분
 
-> **촬영 작업 인계 — 2026-12-20 16:56 KST**: 새 촬영 작업을 시작할 수 있습니다. 이 채팅은 Unreal 에디터·PIE·맵·카메라·큐를 재사용하지 않습니다. 영상 작업 채팅에 직접 전달하지 않습니다.
+> **최종 영상 — 2026-12-20 17:38 KST**: `Submission/CRADLE_Demo.mp4` 프롤로그 포함 166초본 검증·교체 완료. YouTube는 사용자가 직접 업로드한다.
 
-**최종 갱신 2026-12-20 16:56 KST**
+**최종 갱신 2026-12-20 17:38 KST**
+
+## 최신 제출·게임 상태 — 2026-12-20 17:38 KST
+
+- **finalue (heavy, gpt-6.3-astra, xhigh)**: 2700–2723. 2706–2707에서 22개 스틸. 2711에서 총 215프레임 확인. 2715 Reviewer527 모발 92묶음·10,560 정점, 2716 BP_ReviewerSilhouette 컴파일 오류·경고 0건, 2717 맵 적용. 2718–2719 영상 315프레임, 2720–2721 QA 통과. 2723에서는 54회차·85입력, 이상현상 22/22 적용·복구, v4 음성 11종 16회, 5/5 및 40.057초 이송·조작 복귀를 확인했다. PIE off, 세이브와 Config 보존, dirty 0.
+- **deck/deck_finish (standard, gpt-6.2-sol, medium)**: 제출 폴더에 1차 5쪽·결선 10쪽 PDF와 새 표지 및 원고가 있다. 양쪽 PDF 전 페이지 렌더와 한글 표시를 확인했다. 파일 링크와 상세는 [제출 README](../Submission/README.md).
+- **recut (heavy, gpt-6.3-astra, xhigh)**: 40초 세계관 프롤로그를 더해 `Submission/CRADLE_Demo.mp4`를 166초 최종본으로 검증·교체했다. 1080p·24fps·3984프레임·93,487,073바이트, −17.6 LUFS·true peak −1.9 dBFS, 65컷·한국어 자막 19개·조작 안내 8개. 본편 오디오는 이전 검증본 PCM과 일치한다. 126초본은 로컬 중간본.
+- **korean_writer (standard, gpt-6.2-sol, medium)**: 본편·프롤로그 한국어 자막 재집필 및 최종 교정. 본편 11개와 도입 8개 문구를 화면에 표시했다. 별도 SRT는 도입부 고지 두 줄을 묶어 총 18개 구간이다.
+- **웹 GPT**: 추가 작업 없음.
+- **팀원 계정**: 클린 프로젝트 확인.
+- **동현**: YouTube 직접 업로드 후 최종 링크를 제출 페이지에 반영한다.
+- **기록 (fast, gpt-6-luna, low)**: 사용자 확인 사실만 갱신했다. 저장소에 포함할 항목은 기존 공유 범위에 `Submission/` 완성본과 최종 영상 파일을 더한다. 개인 비밀, `Saved/`, 로컬 `docs/CODEX_LOG.md` 원본은 제외한다.
 
 ## 웹 GPT 최종 예비안
 
@@ -58,7 +69,7 @@ A07 v2는 1024×1280이며, 독립 비교에서 세 얼굴 영역 46,050픽셀 �
 
 동현이 `docs/TEAM_TASKS.md`에서 해당 계정용 인용문을 복사해 전달한다.
 
-GitHub 공유 범위는 `docs/TEAM_TASKS.md`, `docs/CRADLE_Developer_Handoff.md`, `.gitignore`, `CRADLE.uproject`, `Config/`, `Content/`다. `docs/CODEX_LOG.md`, `Saved/`, 촬영 원본, 수신 자료, 아트 원본 및 Config의 로컬 Android 파일 서버 보안 토큰은 제외한다. 검수 페이지 등 `Saved/` 링크는 로컬 전용이다.
+GitHub 공유 범위는 `docs/TEAM_TASKS.md`, `docs/CRADLE_Developer_Handoff.md`, `.gitignore`, `CRADLE.uproject`, `Config/`, `Content/`, `Submission/` 완성본을 포함한다. 개인 비밀, `Saved/`, 촬영 원본, 수신 자료, 아트 원본과 로컬 `docs/CODEX_LOG.md`는 제외한다. 검수 페이지 등 `Saved/` 링크는 로컬 전용이다.
 
 ## 계정별 작업 순서
 
